@@ -1,6 +1,6 @@
 # Maison Élora Studio — Haute Coiffure & Luxury Beauty Sanctuary
 
-> **Independent Showcase Project for Smritora**  
+> **Independent Showcase Project for showcase**  
 > *A bespoke, editorial-grade commercial salon website designed and built as a standalone digital flagship.*
 
 ---
